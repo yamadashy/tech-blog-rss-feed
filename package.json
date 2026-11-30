@@ -51,7 +51,7 @@
     "@types/11ty__eleventy-img": "^4.0.0",
     "@types/clean-css": "^4.2.11",
     "@types/html-minifier-terser": "^7.0.2",
-    "@types/node": "^24.19.2",
+    "@types/node": "^26.6.6",
     "@types/open-graph-scraper": "^5.2.3",
     "@vitest/coverage-v8": "^4.1.12",
     "await-to-js": "^3.0.0",
