@@ -306,7 +306,7 @@ export const FEED_INFO_LIST: FeedInfo[] = createFeedInfoList([
   ['Voicy(Zenn Publication)', 'https://zenn.dev/p/voicy/feed'],
   ['WESEEK', 'https://weseek.co.jp/tech/feed/'],
   ['Wantedly', 'https://www.wantedly.com/stories/s/wantedly_engineers/rss.xml'],
-  ['X Mile', 'https://zenn.dev/p/xmile/feed'],
+  ['X Mile', 'https://tech.xmile.co.jp/feed'],
   ['YAZ', 'https://www.yaz.co.jp/feed'],
   ['YOJO Technologies', 'https://note.com/yojo_engineering/m/m59a0657d21e2/rss'],
   ['YOUTRUST', 'https://tech.youtrust.co.jp/feed'],
