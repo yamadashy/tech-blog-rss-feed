@@ -55,7 +55,7 @@
     "@types/open-graph-scraper": "^5.2.3",
     "@vitest/coverage-v8": "^4.1.12",
     "await-to-js": "^3.0.0",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "clean-css": "^5.3.3",
     "dayjs": "^1.11.23",
     "fast-xml-parser": "^5.12.1",
