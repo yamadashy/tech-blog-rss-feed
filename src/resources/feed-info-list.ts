@@ -141,6 +141,7 @@ export const FEED_INFO_LIST: FeedInfo[] = createFeedInfoList([
   ['Happy Elements', 'https://zenn.dev/p/happy_elements/feed'],
   ['HashPort', 'https://tech.hashport.io/feed/'],
   ['HiTalent', 'https://medium.com/feed/@hitalent'],
+  ['HypePaper', 'https://blog.hypepaper.app/blog/ja/feed.xml'],
   ['IDCフロンティア', 'https://blog.idcf.jp/feed'],
   ['IIJ', 'https://eng-blog.iij.ad.jp/feed'],
   ['IVRy', 'https://zenn.dev/p/ivry/feed'],
