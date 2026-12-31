@@ -61,7 +61,7 @@
     "fast-xml-parser": "^5.12.2",
     "feed": "^6.0.0",
     "flat-cache": "^6.1.25",
-    "googleapis": "^182.0.0",
+    "googleapis": "^191.0.0",
     "html-minifier-terser": "^7.2.0",
     "log4js": "^6.9.1",
     "open-graph-scraper": "^6.14.2",
